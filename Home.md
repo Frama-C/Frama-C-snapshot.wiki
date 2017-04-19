@@ -1,0 +1,3 @@
+Welcome to the Frama-C-snapshot wiki!
+
+This wiki mainly hosts manuals for pre-releases of Frama-C. Final releases and their associated documentation are available at http://frama-c.com/download.html

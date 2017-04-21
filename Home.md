@@ -4,4 +4,5 @@ This wiki mainly hosts manuals for pre-releases of Frama-C. Final releases and t
 
 Available releases:
 
+<!-- LAST RELEASE -->
 - [15-Phosphorus beta1](Frama-C-Phosphorus-20170501-beta1)

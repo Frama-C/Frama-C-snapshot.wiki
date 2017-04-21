@@ -1,6 +1,6 @@
 # Frama-C release Phosphorus-20170501-beta1
 ## Sources
- - [Frama-C-Phosphorus-20170501-beta1.tar.gz](downloads/Frama-C-Phosphorus-20170501-beta1.tar.gz)
+ - [Frama-C-Phosphorus-20170501-beta1.tar.gz](downloads/frama-c-Phosphorus-20170501-beta1.tar.gz)
 
 ## Main changes
 

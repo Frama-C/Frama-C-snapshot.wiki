@@ -5,6 +5,7 @@ This wiki mainly hosts manuals for pre-releases of Frama-C. Final releases and t
 Available releases:
 
 <!-- LAST RELEASE -->
+- [18.0-beta (Argon)](Frama-C-18.0-beta-Argon)
 - [Chlorine-20180502](Frama-C-Chlorine-20180502)
 - [Chlorine-20180501](Frama-C-Chlorine-20180501)
 - [Chlorine-20180501-beta](Frama-C-Chlorine-20180501-beta)

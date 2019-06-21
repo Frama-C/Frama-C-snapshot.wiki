@@ -5,6 +5,7 @@ This wiki mainly hosts manuals for pre-releases of Frama-C. Final releases and t
 Available releases:
 
 <!-- LAST RELEASE -->
+- [19.0 (Potassium)](Frama-C-19.0-Potassium)
 - [19.0-beta2 (Potassium)](Frama-C-19.0-beta2-Potassium)
 - [19.0-beta (Potassium)](Frama-C-19.0-beta-Potassium)
 - [18.0 (Argon)](Frama-C-18.0-Argon)

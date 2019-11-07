@@ -17,6 +17,8 @@
 
 ## Main changes
 
+[Full Changelog](https://github.com/Frama-C/Frama-C-snapshot/blob/20.0-beta/Changelog)
+
 ### Kernel
 
 - the minimum required OCaml version is now 4.05.0

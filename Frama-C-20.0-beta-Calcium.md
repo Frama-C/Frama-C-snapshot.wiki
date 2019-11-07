@@ -15,9 +15,7 @@
 - [e-acsl-implementation](manuals/e-acsl-implementation-20.0-beta-Calcium.pdf)
 - [e-acsl](manuals/e-acsl-1.14.pdf)
 
-## Main changes
-
-[Full Changelog](https://github.com/Frama-C/Frama-C-snapshot/blob/20.0-beta/Changelog)
+## Main changes (full Changelog is [here](https://github.com/Frama-C/Frama-C-snapshot/blob/20.0-beta/Changelog))
 
 ### Kernel
 

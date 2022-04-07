@@ -1,3 +1,7 @@
+#### Note: this page moved to our self-hosted Gitlab instance: https://git.frama-c.com/pub/frama-c/-/wikis/home
+
+*This page is no longer being updated; recent releases are only available in [our Gitlab](https://git.frama-c.com/pub/frama-c/-/wikis/home).*
+
 Welcome to the Frama-C-snapshot wiki!
 
 This wiki mainly hosts manuals for pre-releases of Frama-C. Final releases and their associated documentation are available at http://frama-c.com/download.html

@@ -34,8 +34,8 @@ In particular, the tool does not preprocess the code, which makes it prone to re
 ## Download for Linux, macOS, Windows
 
 There are three binaries available:
-- [Linux](): 64-bit statically linked binary; no dependencies required
-- [macOS](): 64-bit mach-O binary (compiled on a Intel Mac, but can run on M1 Macs)
-- [Windows]() : 64-bit command-line executable (to be run on Command Prompt or PowerShell)
+- [Linux](downloads/fc-estimate-difficulty): 64-bit statically linked binary; no dependencies required
+- [macOS](downloads/fc-estimate-difficulty-mac): 64-bit mach-O binary (compiled on a Intel Mac, but can run on M1 Macs)
+- [Windows](downloads/fc-estimate-difficulty.exe) : 64-bit command-line executable (to be run on Command Prompt or PowerShell)
 
 The source code is available in the [public Frama-C development repository](https://git.frama-c.com/pub/frama-c), inside the `share/analysis-scripts` directory.

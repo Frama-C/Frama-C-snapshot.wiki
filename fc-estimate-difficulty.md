@@ -1,4 +1,4 @@
-# fc-estimate-difficulty
+# fc-estimate-difficulty: a tool for estimating the difficulty of analyzing some source code with Frama-C
 
 This page provides binaries for the command-line tool `fc-estimate-difficulty`. Run it as:
 
